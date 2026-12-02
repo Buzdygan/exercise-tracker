@@ -6,7 +6,7 @@ title: Privacy Policy
 
 *Effective December 2, 2026*
 
-Exercise Tracker ("the app") is designed to keep your data on your device.
+Repetitions Tracker ("the app") is designed to keep your data on your device.
 
 ## Data we collect
 

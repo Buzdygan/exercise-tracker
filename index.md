@@ -1,8 +1,8 @@
 ---
-title: Exercise Tracker
+title: Repetitions Tracker
 ---
 
-# Exercise Tracker
+# Repetitions Tracker
 
 A simple iPhone app for logging reps toward a monthly goal.
 
